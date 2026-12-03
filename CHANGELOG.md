@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1
+- Stop cancelled, replaced or wiped BigWigs countdowns from muting other addons. Keep voice previews from overlapping.
+
 ## 1.1.0
 - Other voice addons in the family (BRBoss, Wipe & Win, Job's Done) wait until a countdown has finished.
 - `/gruntcount debug` checks your setup: client version, every game API the addon needs, and which of Kenny's other addons it is working with.

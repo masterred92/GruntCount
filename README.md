@@ -27,7 +27,7 @@ Pick one in BigWigs > Countdown > Voice, and BigWigs uses it wherever it counts 
 
 ## Download
 - **CurseForge:** https://www.curseforge.com/wow/addons/grunt-count. Author: [MasterRed92](https://www.curseforge.com/members/masterred/projects).
-- **Wago Addons:** link coming as soon as the project is live.
+- **Wago Addons:** https://addons.wago.io/addons/grunt-count.
 - **GitHub:** [Releases](https://github.com/masterred92/GruntCount/releases) · [Issues](https://github.com/masterred92/GruntCount/issues)
 - **More by Kenny:** [BRBoss](https://github.com/masterred92/BRBoss) · [WipeAndWin](https://github.com/masterred92/WipeAndWin) · [ParchmentBars](https://github.com/masterred92/ParchmentBars) · [all WoW: Forever addons](https://github.com/masterred92/wow-forever-addons)
 
@@ -46,7 +46,7 @@ Put the `GruntCount` folder in `World of Warcraft\_forever_\Interface\AddOns\` a
 MIT. Written from scratch; no code copied from other addons. Free, no paid features. It doesn't automate gameplay: everything it does is a reaction you can see or something you typed.
 
 ## Development
-`tests/run.sh [path-to-wow-ui-source-forever]` runs `luac -p`, luacheck, the mock-client tests and (with a path) an API check against Blizzard's Forever UI source and the host addons' source. GitHub Actions runs the tests on every push. The release workflow is a manual dry run that builds the zip with [BigWigsMods/packager](https://github.com/BigWigsMods/packager); publishing is switched off until the Wago project ID is added (see the comments in `.github/workflows/release.yml`).
+`tests/run.sh [path-to-wow-ui-source-forever]` runs `luac -p`, luacheck, the mock-client tests and (with a path) an API check against Blizzard's Forever UI source and the host addons' source. GitHub Actions runs the tests on every push. The release workflow builds the zip with [BigWigsMods/packager](https://github.com/BigWigsMods/packager) when a `v*` tag is pushed (see the comments in `.github/workflows/release.yml`).
 
 ## More from MasterRed
 

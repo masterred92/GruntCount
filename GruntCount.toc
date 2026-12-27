@@ -1,8 +1,8 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: Grunt Count
 ## Notes: Gag countdown voices for BigWigs: murlocs, kobolds, gnolls and peons count you in. Uses sounds already in the game.
 ## Author: Kenny
-## Version: 1.1.2
+## Version: 1.1.3
 ## OptionalDeps: BigWigs
 ## X-Hosts: BigWigs
 ## X-License: MIT
